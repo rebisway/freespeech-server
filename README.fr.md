@@ -1,73 +1,72 @@
 <p align="right"><a href="README.md">English</a></p>
 
-<p align="center"><img src=".github/readme/hero-fr.svg" width="100%" alt="FreeSpeech. Vos échanges. Vos serveurs. Messages, groupes et fichiers chiffrés sur votre appareil. Utilisez les serveurs publics ou hébergez les vôtres."></p>
+<p align="center"><img src=".github/readme/banner-fr.svg" width="100%" alt="FreeSpeech · Serveurs. Relais, notifications et annuaire à héberger."></p>
 
-<p align="center">
-<a href="https://play.google.com/store/apps/details?id=org.freespeech.mobile"><img src=".github/readme/play-fr.svg" alt="Google Play"></a>
-<a href="https://github.com/rebisway/freespeech/releases/latest"><img src=".github/readme/windows-fr.svg" alt="Télécharger pour Windows"></a>
-<a href="https://github.com/rebisway/freespeech/releases/latest"><img src=".github/readme/linux-fr.svg" alt="Télécharger pour Linux"></a>
-<a href="https://github.com/rebisway/freespeech/releases/latest"><img src=".github/readme/apk-fr.svg" alt="Fichier APK"></a>
-<a href="https://freespeech.rebisway.com"><img src=".github/readme/site-fr.svg" alt="Site web"></a>
-</p>
+Ce dépôt contient les serveurs de [FreeSpeech](https://github.com/rebisway/freespeech), messagerie chiffrée de bout en bout : ASP.NET Core 10, à héberger soi-même.
 
-<h2>Une messagerie complète au quotidien</h2>
-<p>Android, Windows et Linux, en dix langues, avec thèmes clair et sombre.</p>
-<table>
-<tr>
-<td width="33%" valign="top"><img src=".github/readme/icon-0.svg" width="28" alt=""><br><b>Conversations</b><br>Réponses, réactions, modification et suppression. Indicateur de saisie et accusés de lecture désactivables.</td>
-<td width="33%" valign="top"><img src=".github/readme/icon-1.svg" width="28" alt=""><br><b>Groupes</b><br>Invitations, administration et modération.</td>
-<td width="33%" valign="top"><img src=".github/readme/icon-2.svg" width="28" alt=""><br><b>Fichiers</b><br>Envoyez photos, vidéos et documents en toute confidentialité.</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><img src=".github/readme/icon-3.svg" width="28" alt=""><br><b>Contacts vérifiés</b><br>Ajoutez vos contacts par QR code ou fiche à usage unique. Vérifiez-les par un code de sécurité partagé.</td>
-<td width="33%" valign="top"><img src=".github/readme/icon-4.svg" width="28" alt=""><br><b>Sauvegarde</b><br>Sauvegarde chiffrée, une même identité sur plusieurs appareils.</td>
-<td width="33%" valign="top"><img src=".github/readme/icon-5.svg" width="28" alt=""><br><b>Perte ou vol</b><br>Code PIN, effacement à distance et passage à une nouvelle identité transmise aux contacts.</td>
-</tr>
-</table>
-<h2>Un espace pour chaque équipe</h2>
-<p>Bureau d’études, atelier, appel d’offres, direction, famille ou association : chaque groupe réunit les seules personnes concernées.</p>
-<p align="center"><img src=".github/readme/desktop-fr.jpg" width="100%" alt="L’application de bureau : un groupe de travail et un plan partagé."></p>
-<h2>Garder la maîtrise de ses échanges</h2>
-<table>
-<tr>
-<td width="50%" valign="top"><b>Particuliers</b><br>Une conversation que l’on sait observée n’est plus tout à fait libre. Famille, santé, opinions : échangez sans publicité ni pistage, sur les serveurs que vous choisissez.</td>
-<td width="50%" valign="top"><b>Entreprises et industrie</b><br>Plans, procédés, formulations, appels d’offres : avec votre propre serveur, vous décidez qui accède au réseau, où il est hébergé et qui l’administre.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>Administrations et collectivités</b><br>Hébergez la messagerie sur vos machines, sans demander de numéro personnel aux agents, et contrôlez le logiciel avant de le déployer.</td>
-<td width="50%" valign="top"><b>Associations, secret professionnel, rédactions</b><br>Un serveur à vous, sur invitation, avec des rôles d’administration et de modération dans les groupes.</td>
-</tr>
-</table>
-<h2>Directement d’un client à l’autre</h2>
-<ul>
-<li>Aucun message conservé sur les serveurs</li>
-<li>Données protégées sur votre appareil</li>
-<li>Serveurs publics, ou le vôtre</li>
-</ul>
-<h2>Les dépôts</h2>
-<table>
-<tr><td><a href="https://github.com/rebisway/freespeech-common">freespeech-common</a></td><td>Protocole, documentation et bibliothèque partagée</td></tr>
-<tr><td><a href="https://github.com/rebisway/freespeech-server">freespeech-server</a> (ce dépôt)</td><td>Serveurs, installation et administration</td></tr>
-<tr><td><a href="https://github.com/rebisway/freespeech-client">freespeech-client</a></td><td>Applications et bibliothèque cliente</td></tr>
-</table>
-<h2>Documentation</h2>
-<table>
-<tr><th>Sujet</th><th>Français</th><th>English</th></tr>
-<tr><td>Installer un relais</td><td><a href="doc/fr/INSTALL_RELAY.fr.md">INSTALL_RELAY.fr.md</a></td><td><a href="doc/en/INSTALL_RELAY.en.md">INSTALL_RELAY.en.md</a></td></tr>
-<tr><td>Installer la passerelle de notifications</td><td><a href="doc/fr/INSTALL_PUSH.fr.md">INSTALL_PUSH.fr.md</a></td><td><a href="doc/en/INSTALL_PUSH.en.md">INSTALL_PUSH.en.md</a></td></tr>
-<tr><td>Installer un annuaire de relais</td><td><a href="doc/fr/INSTALL_DIRECTORY.fr.md">INSTALL_DIRECTORY.fr.md</a></td><td><a href="doc/en/INSTALL_DIRECTORY.en.md">INSTALL_DIRECTORY.en.md</a></td></tr>
-<tr><td>Plusieurs serveurs sur une machine</td><td><a href="doc/fr/INSTALL_HOST.fr.md">INSTALL_HOST.fr.md</a></td><td><a href="doc/en/INSTALL_HOST.en.md">INSTALL_HOST.en.md</a></td></tr>
-<tr><td>Administrer ses serveurs</td><td><a href="doc/fr/ADMINISTRATION.fr.md">ADMINISTRATION.fr.md</a></td><td><a href="doc/en/ADMINISTRATION.en.md">ADMINISTRATION.en.md</a></td></tr>
-<tr><td>Ligne de commande du relais</td><td><a href="doc/fr/cli-relay.fr.md">cli-relay.fr.md</a></td><td><a href="doc/en/cli-relay.en.md">cli-relay.en.md</a></td></tr>
-<tr><td>Ligne de commande de la passerelle</td><td><a href="doc/fr/cli-push.fr.md">cli-push.fr.md</a></td><td><a href="doc/en/cli-push.en.md">cli-push.en.md</a></td></tr>
-<tr><td>Ligne de commande de l’annuaire</td><td><a href="doc/fr/cli-directory.fr.md">cli-directory.fr.md</a></td><td><a href="doc/en/cli-directory.en.md">cli-directory.en.md</a></td></tr>
-<tr><td>Diagrammes de classes</td><td colspan="2"><a href="doc/diagrams/">doc/diagrams/</a></td></tr>
-<tr><td>Compiler les serveurs</td><td><a href="doc/fr/BUILD.fr.md">BUILD.fr.md</a></td><td><a href="doc/en/BUILD.en.md">BUILD.en.md</a></td></tr>
-</table>
-<div align="center">
-<h2>Soutenir FreeSpeech</h2>
-<p>Les dons financent la maintenance, les serveurs, le matériel de test et la version iPhone.</p>
-<p><a href="https://liberapay.com/Rebisway"><img src=".github/readme/give0-fr.svg" alt="Don régulier (Liberapay)"></a> <a href="https://buy.stripe.com/4gMcN5cbPd7D45z6DHg3600"><img src=".github/readme/give1-fr.svg" alt="Don unique (Stripe)"></a></p>
-</div>
-<hr>
-<p align="center"><sub>© 2024-2026 Thomas Gourgnier · Logiciel libre sous licence <a href="LICENSE">GNU AGPL v3.0 ou ultérieure</a> · <a href="mailto:contact@rebisway.com">Signaler une faille de sécurité</a></sub></p>
+## Architecture
+
+```mermaid
+flowchart LR
+    A["Application A"] <-- WebSocket --> R1["Relais 1"]
+    B["Application B"] <-- WebSocket --> R2["Relais 2"]
+    R1 <-- "S2S" --> R2
+    R2 --> P["Passerelle de notifications"] --> F["FCM"]
+    R1 -.-> D["Annuaire"]
+    A -.-> D
+```
+
+| Serveur | Projet | Rôle |
+|---|---|---|
+| Relais | `freespeech.relay` | Achemine les messages entre les appareils connectés, sans les conserver ; public ou réservé aux identités autorisées |
+| Passerelle de notifications | `freespeech.push` | Réveille les téléphones par un message sans contenu ; seule détentrice des identifiants FCM |
+| Annuaire | `freespeech.directory` | Indique à une nouvelle application des relais qui acceptent des comptes |
+
+Deux serveurs ne se parlent qu’après acceptation par leurs deux administrateurs ; chacun s’identifie par sa propre clé, sans secret partagé.
+
+## Installation
+
+Sur Ubuntu avec nginx et systemd : [installer un relais](doc/fr/INSTALL_RELAY.fr.md), [la passerelle](doc/fr/INSTALL_PUSH.fr.md), [un annuaire](doc/fr/INSTALL_DIRECTORY.fr.md), ou [plusieurs serveurs sur une machine](doc/fr/INSTALL_HOST.fr.md).
+
+## Administration
+
+Chaque serveur se règle à chaud par sa commande `admin`, utilisable depuis la machine seulement, et signale par `check` un secret absent ou trop faible. Voir le [guide d’administration](doc/fr/ADMINISTRATION.fr.md).
+
+## Compilation
+
+```bash
+dotnet build FreeSpeech.Server.slnx
+```
+
+Le dépôt `freespeech-common` doit se trouver à côté de celui-ci. [Détails](doc/fr/BUILD.fr.md).
+
+## Documentation
+
+| Sujet | Français | English |
+|---|---|---|
+| Installer un relais | [INSTALL_RELAY.fr.md](doc/fr/INSTALL_RELAY.fr.md) | [INSTALL_RELAY.en.md](doc/en/INSTALL_RELAY.en.md) |
+| Installer la passerelle de notifications | [INSTALL_PUSH.fr.md](doc/fr/INSTALL_PUSH.fr.md) | [INSTALL_PUSH.en.md](doc/en/INSTALL_PUSH.en.md) |
+| Installer un annuaire | [INSTALL_DIRECTORY.fr.md](doc/fr/INSTALL_DIRECTORY.fr.md) | [INSTALL_DIRECTORY.en.md](doc/en/INSTALL_DIRECTORY.en.md) |
+| Plusieurs serveurs sur une machine | [INSTALL_HOST.fr.md](doc/fr/INSTALL_HOST.fr.md) | [INSTALL_HOST.en.md](doc/en/INSTALL_HOST.en.md) |
+| Administration | [ADMINISTRATION.fr.md](doc/fr/ADMINISTRATION.fr.md) | [ADMINISTRATION.en.md](doc/en/ADMINISTRATION.en.md) |
+| Ligne de commande du relais | [cli-relay.fr.md](doc/fr/cli-relay.fr.md) | [cli-relay.en.md](doc/en/cli-relay.en.md) |
+| Ligne de commande de la passerelle | [cli-push.fr.md](doc/fr/cli-push.fr.md) | [cli-push.en.md](doc/en/cli-push.en.md) |
+| Ligne de commande de l’annuaire | [cli-directory.fr.md](doc/fr/cli-directory.fr.md) | [cli-directory.en.md](doc/en/cli-directory.en.md) |
+| Diagrammes de classes | [doc/diagrams/](doc/diagrams/) | [doc/diagrams/](doc/diagrams/) |
+| Compiler les serveurs | [BUILD.fr.md](doc/fr/BUILD.fr.md) | [BUILD.en.md](doc/en/BUILD.en.md) |
+
+## Les autres dépôts
+
+| Dépôt | Contenu |
+|---|---|
+| [freespeech](https://github.com/rebisway/freespeech) | Présentation du projet |
+| [freespeech-common](https://github.com/rebisway/freespeech-common) | Protocole et bibliothèque partagée |
+| [freespeech-client](https://github.com/rebisway/freespeech-client) | Applications Android, Windows et Linux |
+
+## Contribuer
+
+Les signalements, les relectures, les tests et les corrections sont les bienvenus. Pour signaler une faille de sécurité, écrivez à <contact@rebisway.com>.
+
+## Licence
+
+[GNU AGPL v3.0 ou ultérieure](LICENSE) · © 2024-2026 Thomas Gourgnier
