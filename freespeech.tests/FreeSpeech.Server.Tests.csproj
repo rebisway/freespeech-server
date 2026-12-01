@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Tests of the servers on their own: configuration checks, administration, notifications. The tests that need the client
+       library live in the client repository, which also uses the helpers of this folder. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\freespeech.ops\FreeSpeech.Ops.csproj" />
+    <!-- Built first: the tests start the real programs from their output folders. -->
+    <ProjectReference Include="..\freespeech.relay\FreeSpeech.Relay.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\freespeech.push\FreeSpeech.Push.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\freespeech.directory\FreeSpeech.Directory.csproj" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Reflection.AssemblyMetadataAttribute"><_Parameter1>FsServerDir</_Parameter1><_Parameter2>$(MSBuildProjectDirectory)\..\</_Parameter2></AssemblyAttribute>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <Using Include="FreeSpeech.Protocol" />
+  </ItemGroup>
+
+</Project>

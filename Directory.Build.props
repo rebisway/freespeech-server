@@ -1,0 +1,13 @@
+<Project>
+
+	<!-- Shared sources: the submodule of this repository when present, otherwise the clone next to it (or next to the repository
+	     that holds this one as a submodule). -->
+	<PropertyGroup>
+		<FsCommonDir Condition="Exists('$(MSBuildThisFileDirectory)common\freespeech.protocol')">$(MSBuildThisFileDirectory)common\</FsCommonDir>
+		<FsCommonDir Condition="'$(FsCommonDir)' == '' And Exists('$(MSBuildThisFileDirectory)..\freespeech-common\freespeech.protocol')">$(MSBuildThisFileDirectory)..\freespeech-common\</FsCommonDir>
+		<FsCommonDir Condition="'$(FsCommonDir)' == '' And Exists('$(MSBuildThisFileDirectory)..\common\freespeech.protocol')">$(MSBuildThisFileDirectory)..\common\</FsCommonDir>
+	</PropertyGroup>
+
+	<Import Project="$(MSBuildThisFileDirectory)version.props" />
+
+</Project>

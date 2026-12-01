@@ -1,0 +1,16 @@
+<Project>
+
+	<!-- Version and release date of every program of this repository, each on its own, written in clear.
+	     Raised by scripts/bump-version.ps1 -Component <relay|push|directory> before publishing that program. -->
+	<PropertyGroup>
+		<FsRelayVersion>1.9.0</FsRelayVersion>
+		<FsRelayVersionDate>2026-10-31</FsRelayVersionDate>
+
+		<FsPushVersion>1.5.0</FsPushVersion>
+		<FsPushVersionDate>2026-10-28</FsPushVersionDate>
+
+		<FsDirectoryVersion>1.2.0</FsDirectoryVersion>
+		<FsDirectoryVersionDate>2026-10-28</FsDirectoryVersionDate>
+	</PropertyGroup>
+
+</Project>
